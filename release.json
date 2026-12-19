@@ -1,10 +1,10 @@
 {
-  "version": "1.3.4",
+  "version": "1.3.5",
   "released_at": "2026-12-19",
   "notes": [
-    "شاشة «حسابات مستنية الموافقة» في المنيو الرئيسي بشارة بالعدد، بتظهر في العربي والإنجليزي",
-    "اسم الفرع في القائمة الجانبية بقى الاسم الحقيقي بدل النص المؤقت",
-    "تحديث تطبيق الشركة من سيرفر الشركة نفسه من غير توكن، ومفيش تحديث لنسخة أقدم"
+    "تطبيق الشركة بياخد تحديثه من سيرفر الشركة بس (/update/staff.json) — مفيش أي قراءة من جيت هب",
+    "لو ملف التثبيت مش مرفوع، مفيش زرار تحديث وبتظهر رسالة واضحة",
+    "التنزيل من /update/staff.apk من غير توكن"
   ],
-  "apk_url": "https://github.com/sahlapps/sahlapp-update-feed/raw/main/SahlApp-Customers-v1.3.4.apk"
+  "apk_url": "https://github.com/sahlapps/sahlapp-update-feed/raw/main/SahlApp-Customers-v1.3.5.apk"
 }
