@@ -1,10 +1,9 @@
 {
-  "version": "1.2.4",
+  "version": "1.2.5",
   "released_at": "2026-12-19",
   "notes": [
-    "زرار «تحديث الآن» بقى بينزّل التحديث ويتثبته من جوه التطبيق",
-    "التحديث بيتقرأ من مستودع GitHub العام",
-    "اختيار «هبعت الفلوس من» و«عايز الفلوس توصل على» + زرار نسخ لكل رقم"
+    "نص الخصوصية بقى جملة واحدة: بياناتك بتستخدم في تنفيذ طلبات التحويل",
+    "زرار التحديث بينزّل التحديث ويتثبته من جوه التطبيق"
   ],
-  "apk_url": "https://github.com/sahlapps/sahlapp-update-feed/raw/main/SahlApp-Customers-v1.2.4.apk"
+  "apk_url": "https://github.com/sahlapps/sahlapp-update-feed/raw/main/SahlApp-Customers-v1.2.5.apk"
 }
