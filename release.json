@@ -1,9 +1,9 @@
 {
-  "version": "1.2.6",
+  "version": "1.2.7",
   "released_at": "2026-12-19",
   "notes": [
-    "نص الخصوصية بقى جملة واحدة: بياناتك بتستخدم في تنفيذ طلبات التحويل / Your data is used to process your transfer requests.",
-    "اتشال أي كلام عن مكافحة غسل الأموال أو الجهات المختصة أو التشفير من كل الشاشات"
+    "إصلاح شاشة «إنشاء النظام»: التطبيق بيفتح على تسجيل الدخول لما السيرفر يقول النظام متسطب",
+    "نص الخصوصية جملة واحدة: بياناتك بتستخدم في تنفيذ طلبات التحويل"
   ],
-  "apk_url": "https://github.com/sahlapps/sahlapp-update-feed/raw/main/SahlApp-Customers-v1.2.6.apk"
+  "apk_url": "https://github.com/sahlapps/sahlapp-update-feed/raw/main/SahlApp-Customers-v1.2.7.apk"
 }
