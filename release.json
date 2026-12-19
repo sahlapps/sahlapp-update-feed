@@ -1,9 +1,9 @@
 {
-  "version": "1.2.5",
+  "version": "1.2.6",
   "released_at": "2026-12-19",
   "notes": [
-    "نص الخصوصية بقى جملة واحدة: بياناتك بتستخدم في تنفيذ طلبات التحويل",
-    "زرار التحديث بينزّل التحديث ويتثبته من جوه التطبيق"
+    "نص الخصوصية بقى جملة واحدة: بياناتك بتستخدم في تنفيذ طلبات التحويل / Your data is used to process your transfer requests.",
+    "اتشال أي كلام عن مكافحة غسل الأموال أو الجهات المختصة أو التشفير من كل الشاشات"
   ],
-  "apk_url": "https://github.com/sahlapps/sahlapp-update-feed/raw/main/SahlApp-Customers-v1.2.5.apk"
+  "apk_url": "https://github.com/sahlapps/sahlapp-update-feed/raw/main/SahlApp-Customers-v1.2.6.apk"
 }
