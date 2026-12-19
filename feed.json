@@ -1,0 +1,10 @@
+{
+  "version": "1.2.3",
+  "released_at": "2026-12-19",
+  "notes": [
+    "التحديث بقى بينزّل ويتثبت من جوه التطبيق نفسه",
+    "زرار التحديث بيقرأ الإصدار من مستودع GitHub",
+    "اختيار «هبعت الفلوس من» و«عايز الفلوس توصل على» + زرار نسخ لكل رقم"
+  ],
+  "apk_url": "https://github.com/sahlapps/sahlapp-update-feed/raw/main/SahlApp-Customers-v1.2.3.apk"
+}
